@@ -6,3 +6,6 @@ Experiment Date: Wed Jan 28 12:28:10 IST 2026
 ## Feature Branch Changes
 - Feature 1: Branching experiment
 - Feature 2: Merge conflict simulation
+## Feature Branch Exclusive Content
+1. Created from feature-branch
+2. For merge conflict demo
