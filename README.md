@@ -17,3 +17,9 @@ Experiment Date: Wed Jan 28 12:28:10 IST 2026
 ## Feature Branch Exclusive Content
 1. Created from feature-branch
 2. For merge conflict demo
+## Pull Request Demonstration
+This section was added to demonstrate:
+1. Creating a new branch
+2. Making changes
+3. Creating a Pull Request
+4. Merging via GitHub
