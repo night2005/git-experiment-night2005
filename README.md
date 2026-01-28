@@ -2,3 +2,7 @@
 ## By YUVAL SHAH
 This is for my college Git experiment.
 Experiment Date: Wed Jan 28 12:28:10 IST 2026
+## Features Added
+## Feature Branch Changes
+- Feature 1: Branching experiment
+- Feature 2: Merge conflict simulation
